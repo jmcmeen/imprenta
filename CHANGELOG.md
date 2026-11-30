@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+### Changed
+
+- The workflows, and the starter project's check workflow that `imprenta new` writes, use
+  the Node 24 majors of their actions (checkout v7, setup-uv v7, upload-artifact v7,
+  download-artifact v8, upload-pages-artifact v5, deploy-pages v5), as GitHub retires Node
+  20 on its runners. A content repo made from an older starter can take the same bumps (#4).
+
 ## [0.1.2] - 2026-10-24
 
 ### Added
