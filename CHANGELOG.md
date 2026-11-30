@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-11-30
+
 ### Changed
 
 - The workflows, and the starter project's check workflow that `imprenta new` writes, use
