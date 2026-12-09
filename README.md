@@ -31,7 +31,7 @@ engine's own tests exercise, so it is always set up for that release.
 
 ## Dependencies
 
-The engine is small. Python 3.10 or newer, two libraries, and the rendering
+The engine is small. Python 3.11 or newer, two libraries, and the rendering
 tools a content repo installs itself.
 
 | | what | why |

@@ -58,7 +58,7 @@ tests/         pytest; conftest builds a two-catalog sample project in tmp_path;
 ## Working here
 
 - `make install` (uv sync with the dev and TUI extras), `make test`, `make
-  lint`, `make fmt`, `make check` (what CI runs). Python ≥ 3.10.
+  lint`, `make fmt`, `make check` (what CI runs). Python ≥ 3.11.
 - Versions come from `vX.Y.Z` tags via hatch-vcs. `release.yml` bumps the patch
   on every green merge to main and rolls `CHANGELOG.md`'s Unreleased section
   into the release; a minor or major bump is a manual run of that workflow.
