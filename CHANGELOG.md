@@ -10,9 +10,9 @@ All notable changes to this project are documented here. The format is based on
 
 - **Behavior change:** imprenta requires Python 3.11 or later. Python 3.10 reached end of
   life in October 2026; pip on 3.10 keeps installing 0.1.3, the last release to support
-  it. The starter project that `imprenta new` writes asks for Python 3.11 or later too (#6)
+  it. The starter project that `imprenta new` writes asks for Python 3.11 or later too.
   Content repos: set `requires-python = ">=3.11"` in `pyproject.toml` before bumping the
-  imprenta pin, then run `uv lock`
+  imprenta pin, then run `uv lock` (#6)
 
 ## [0.1.3] - 2026-11-30
 
