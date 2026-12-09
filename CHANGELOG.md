@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-09
+
 ### Changed
 
 - **Behavior change:** imprenta requires Python 3.11 or later. Python 3.10 reached end of
